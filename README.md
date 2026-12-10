@@ -1,4 +1,22 @@
-# Criando um Assistente de Investimentos com RPA e IA Generativa
+# 🤖 Assistente de Investimentos com RPA, n8n e IA
+
+> **Laboratório do Bootcamp Santander Automação com n8n (DIO).** O enunciado original da DIO está mais abaixo; aqui em cima está a **minha entrega**.
+
+## ✅ Minha entrega
+
+| Etapa | O que fiz |
+|---|---|
+| RPA em Python | [Notebook](rpa/extrair_clientes.ipynb) que baixa a página de clientes, lê a tabela com BeautifulSoup e envia cada cliente em JSON para um webhook do n8n. [Abrir no Colab](https://colab.research.google.com/github/OdilonLuccas/dio-lab-assistente-investimentos-rpa-n8n/blob/main/rpa/extrair_clientes.ipynb) |
+| Workflow no n8n | Recebe os clientes, cruza o perfil de investidor com as opções de [`docs/data.csv`](docs/data.csv) e monta a mensagem de cada um |
+| IA generativa | Gera uma mensagem personalizada para cada cliente, de acordo com o perfil de investidor |
+
+**Tecnologias:** Python · requests · BeautifulSoup · n8n (cloud) · IA generativa · Google Colab
+
+**O que levei para o trabalho:** a mesma ideia de "robô que lê uma tela e dispara um fluxo" está no meu [Monitor de chamados GLPI](https://github.com/OdilonLuccas/glpi-ticket-monitor).
+
+---
+
+## 📄 Enunciado original do desafio (DIO)
 
 ## Descrição
 
@@ -170,9 +188,6 @@ Conecte o Agente de IA do N8N a um modelo como Gemini ou GPT para:
 **Bons estudos e mãos à obra** 🚀
 
 Se tiver dúvidas, lembre-se: a melhor forma de aprender é experimentando. Erre, corrija e celebre cada pequena vitória no caminho.
-https://odilonluccas.app.n8n.cloud/workflow/8KnKJ0vifHwdKX4j?projectId=XXwLT1WxQ58ALW6i
-
-https://colab.research.google.com/github/OdilonLuccas/dio-lab-assistente-investimentos-rpa-n8n/blob/main/rpa/extrair_clientes.ipynb#scrollTo=MmL6DwgHG38u
 
 <!-- portfolio-links -->
 ---
