@@ -174,4 +174,12 @@ https://odilonluccas.app.n8n.cloud/workflow/8KnKJ0vifHwdKX4j?projectId=XXwLT1WxQ
 
 https://colab.research.google.com/github/OdilonLuccas/dio-lab-assistente-investimentos-rpa-n8n/blob/main/rpa/extrair_clientes.ipynb#scrollTo=MmL6DwgHG38u
 
+<!-- portfolio-links -->
+---
 
+### 🔗 Faz parte do meu portfólio
+Trilha **Automação e IA** em [odilonluccas.github.io](https://odilonluccas.github.io/#p-n8n), onde mostro como meus projetos se conectam.
+**Projetos relacionados:** [Cajubyte](https://github.com/OdilonLuccas/cajubyte-ferramentas)
+**Em desenvolvimento (privado):** Automação financeira offline
+
+[Portfólio](https://odilonluccas.github.io) · [LinkedIn](https://www.linkedin.com/in/odilonluccas) · [GitHub](https://github.com/OdilonLuccas)
