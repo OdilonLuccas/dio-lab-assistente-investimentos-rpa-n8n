@@ -179,7 +179,9 @@ https://colab.research.google.com/github/OdilonLuccas/dio-lab-assistente-investi
 
 ### 🔗 Faz parte do meu portfólio
 Trilha **Automação e IA** em [odilonluccas.github.io](https://odilonluccas.github.io/#p-n8n), onde mostro como meus projetos se conectam.
+
 **Projetos relacionados:** [Cajubyte](https://github.com/OdilonLuccas/cajubyte-ferramentas)
+
 **Em desenvolvimento (privado):** Automação financeira offline
 
 [Portfólio](https://odilonluccas.github.io) · [LinkedIn](https://www.linkedin.com/in/odilonluccas) · [GitHub](https://github.com/OdilonLuccas)
